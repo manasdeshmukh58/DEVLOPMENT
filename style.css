@@ -1,0 +1,22 @@
+h4 {
+    color :green;
+}
+
+p {
+    color:blue
+}
+
+button {
+    color:whitesmoke;
+    background-color: rgb(255, 178, 156);
+}
+
+body {
+    background-color: #5C164E;
+}
+h1 {
+    color:lime
+}
+
+/* here,you use #headingone also in place of h1 */
+

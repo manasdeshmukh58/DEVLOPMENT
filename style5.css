@@ -1,0 +1,17 @@
+div{
+    color: blue;
+    height: 200px;
+    background-color: pink;
+    width: 100px;
+    border-color: brown;
+    border-color: blue;
+    
+}
+
+h1{
+   width: 200px;
+   height: 50px;
+   border-style: dashed;
+   border-color: black;
+   text-align: center;
+}
